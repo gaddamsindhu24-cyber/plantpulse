@@ -297,7 +297,7 @@ scanButton.addEventListener("click", async function () {
 
     try {
         const response = await fetch(
-            "http://localhost:5000/api/detect-plant",
+            "https://plantpulse-tr81.onrender.com/api/detect-plant",
             {
                 method: "POST",
                 body: formData
