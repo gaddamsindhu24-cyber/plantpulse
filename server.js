@@ -75,8 +75,8 @@ app.post("/api/detect-plant", upload.single("plantImage"), async (req, res) => {
 }
 });
 
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
-    console.log(`PlantPulse backend running at http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`PlantPulse backend running on port ${PORT}`);
 });
