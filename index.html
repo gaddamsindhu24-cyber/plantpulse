@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlantPulse - Smart Plant Care</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">🌿 PlantPulse</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#health-section">Plant Health</a></li>
+                <li><a href="#care-section">Care Solutions</a></li>
+                <li><a href="#dos-section">Do's & Don'ts</a></li>
+                <li><a href="#tips-section">Care Tips</a></li>
+                <li><a href="#plant-info-section">Plant Guide</a></li>
+                <li><a href="#watering-section">Watering Reminder</a></li>
+                <li><a href="#ai-detection">AI Detection</a></li>
+                <li><a href="#shops-section">Nearby Shops</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">GROW GREEN, LIVE GREEN</p>
+
+            <h1>Give Your Plants<br>
+                The Care They Deserve
+            </h1>
+
+            <p>
+                Discover plant health problems, find the right
+                solutions and learn how to keep your plants healthy.
+            </p>
+
+            <a href="#health-section" class="btn">Explore Plant Care</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>What Can PlantPulse Do?</h2>
+
+        <p class="section-desc">
+            Everything you need to take care of your plants.
+        </p>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <span>🪴</span>
+                <h3>Plant Health Checker</h3>
+                <p>Identify common plant problems and understand their possible causes.</p>
+                <a href="#health-section">Explore</a>
+            </div>
+
+            <div class="feature-card">
+                <span>🌱</span>
+                <h3>Care Solutions</h3>
+                <p>Discover simple ways to help unhealthy plants recover.</p>
+                <a href="#care-section">Explore</a>
+            </div>
+
+            <div class="feature-card">
+                <span>📋</span>
+                <h3>Do's & Don'ts</h3>
+                <p>Learn the right and wrong ways to care for your plants.</p>
+                <a href="#dos-section">Explore</a>
+            </div>
+
+            <div class="feature-card">
+                <span>🏡</span>
+                <h3>Nearby Plant Shops</h3>
+                <p>Find fertilizer, organic compost and gardening shops near you.</p>
+                <a href="#shops-section">Explore</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Plant Health Checker -->
+    <section class="features" id="health-section">
+        <h2>🌿 Plant Health Checker</h2>
+        <p class="section-desc">
+            Select the symptom you notice to learn about possible causes.
+        </p>
+
+        <div class="feature-card">
+            <label for="symptom">Select a plant symptom:</label>
+
+            <select id="symptom">
+                <option value="">Choose a symptom</option>
+                <option value="yellow">Yellow leaves</option>
+                <option value="brown">Brown leaf tips</option>
+                <option value="wilting">Wilting leaves</option>
+                <option value="spots">Spots on leaves</option>
+                <option value="growth">Slow plant growth</option>
+            </select>
+
+            <button type="button" id="check-health">Check Plant Health</button>
+
+            <div id="health-result" aria-live="polite">
+                Your plant care suggestions will appear here.
+            </div>
+        </div>
+    </section>
+
+    <!-- Care Solutions -->
+    <section class="features" id="care-section">
+        <h2>🌱 Care Solutions</h2>
+        <p class="section-desc">
+            Simple steps to help your plants stay healthy.
+        </p>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <span>💧</span>
+                <h3>Proper Watering</h3>
+                <p>Check the soil before watering. Avoid keeping the soil too wet.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>☀️</span>
+                <h3>Sunlight</h3>
+                <p>Place your plant where it receives the right amount of light.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🌾</span>
+                <h3>Healthy Soil</h3>
+                <p>Use suitable soil and make sure the pot has proper drainage.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🪴</span>
+                <h3>Regular Care</h3>
+                <p>Check leaves and stems regularly for signs of pests or damage.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Do's and Don'ts -->
+    <section class="features" id="dos-section">
+        <h2>📋 Plant Care Do's & Don'ts</h2>
+        <p class="section-desc">
+            Follow these simple tips while caring for your plants.
+        </p>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>✅ Do's</h3>
+                <p>✔ Water according to your plant's needs.</p>
+                <p>✔ Provide suitable sunlight.</p>
+                <p>✔ Use good-quality soil.</p>
+                <p>✔ Remove dead leaves.</p>
+                <p>✔ Check regularly for pests.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>❌ Don'ts</h3>
+                <p>✘ Don't overwater your plants.</p>
+                <p>✘ Don't ignore unhealthy leaves.</p>
+                <p>✘ Don't use too much fertilizer.</p>
+                <p>✘ Don't keep plants in unsuitable places.</p>
+                <p>✘ Don't ignore drainage holes.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Nearby Shops -->
+    <section class="features" id="shops-section">
+        <h2>🏡 Find Nearby Plant Shops</h2>
+        <p class="section-desc">
+            Search for nurseries, fertilizers and organic compost shops near you.
+        </p>
+
+        <div class="feature-card">
+            <h3>Find Gardening Supplies</h3>
+
+            <p>
+                Use Google Maps to find nearby nurseries and gardening shops.
+            </p>
+
+            <a
+                href="https://www.google.com/maps/search/plant+nurseries+near+me/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Find Plant Nurseries
+            </a>
+
+            <br><br>
+
+            <a
+                href="https://www.google.com/maps/search/organic+compost+near+me/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Find Organic Compost
+            </a>
+
+            <br><br>
+
+            <a
+                href="https://www.google.com/maps/search/gardening+fertilizer+shops+near+me/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Find Fertilizer Shops
+            </a>
+        </div>
+    </section>
+
+
+    <!-- Plant Care Tips -->
+    <section class="features" id="tips-section">
+        <h2>🌼 Daily Plant Care Tips</h2>
+        <p class="section-desc">
+            Small habits can make a big difference to your plants.
+        </p>
+
+        <div class="feature-container">
+            <div class="feature-card">
+                <span>💧</span>
+                <h3>Check Soil Moisture</h3>
+                <p>Touch the soil before watering to check whether your plant needs water.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🌞</span>
+                <h3>Provide Proper Light</h3>
+                <p>Understand your plant's sunlight needs and place it accordingly.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🍃</span>
+                <h3>Clean the Leaves</h3>
+                <p>Gently remove dust from leaves so they can receive enough light.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🔍</span>
+                <h3>Inspect Your Plants</h3>
+                <p>Regularly check for unusual spots, pests or changes in growth.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Plant Information -->
+    <section class="features" id="plant-info-section">
+        <h2>🌿 Plant Information Guide</h2>
+        <p class="section-desc">
+            Select a plant to learn how to take care of it.
+        </p>
+
+        <div class="feature-card" style="max-width:650px; margin:30px auto;">
+            <label for="plant-select">Choose a plant:</label>
+
+            <select id="plant-select">
+                <option value="">Select a plant</option>
+                <option value="rose">Rose</option>
+                <option value="money">Money Plant</option>
+                <option value="tulsi">Tulsi</option>
+                <option value="aloe">Aloe Vera</option>
+                <option value="snake">Snake Plant</option>
+            </select>
+
+            <button type="button" id="plant-info-button">
+                Show Plant Information
+            </button>
+
+            <div id="plant-info-result" aria-live="polite">
+                Plant information will appear here.
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Plant Watering Reminder -->
+    <section class="features" id="watering-section">
+        <h2>⏰ Plant Watering Reminder</h2>
+        <p class="section-desc">
+            Set a reminder for your next plant watering day.
+        </p>
+
+        <div class="feature-card" style="max-width:650px; margin:30px auto;">
+            <label for="watering-plant">Choose your plant:</label>
+            <select id="watering-plant">
+                <option value="">Select a plant</option>
+                <option value="Rose">Rose</option>
+                <option value="Money Plant">Money Plant</option>
+                <option value="Tulsi">Tulsi</option>
+                <option value="Aloe Vera">Aloe Vera</option>
+                <option value="Snake Plant">Snake Plant</option>
+            </select>
+
+            <label for="watering-date">Next watering date:</label>
+            <input type="date" id="watering-date">
+
+            <button type="button" id="save-watering">
+                Save Reminder
+            </button>
+
+            <div id="watering-result" aria-live="polite">
+                Your saved watering reminder will appear here.
+            </div>
+        </div>
+    </section>
+<!-- AI Plant Photo Detection -->
+<section class="features" id="ai-detection">
+    <h2>AI Plant Disease Detection</h2>
+    <p>Upload a photo of your plant or leaf to check its health.</p>
+
+    <div class="detection-box">
+        <input
+            type="file"
+            id="plant-image"
+            accept="image/*"
+        >
+
+        <div>
+            <img
+                id="image-preview"
+                alt="Plant photo preview"
+                style="display:none; max-width:300px; margin-top:15px;"
+            >
+        </div>
+
+        <button id="scan-plant" type="button">
+            Scan Plant
+        </button>
+
+        <p id="scan-status"></p>
+
+        <div id="scan-result"></div>
+    </div>
+</section>
+    <!-- Footer -->
+    <footer>
+        <h2>🌿 PlantPulse</h2>
+        <p>Helping plants grow healthier and greener.</p>
+        <p>© 2026 PlantPulse. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
